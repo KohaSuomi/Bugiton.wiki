@@ -6,6 +6,10 @@ Bugi-perjantaisin on tarkoitus testata ja kommentoida yhteisön [Bugzillasta](ht
 
 Bugi-perjantai järjestetään noin kerran kuussa osoitteessa https://meet.jit.si/adminsuomikoha. Bugiperjantaiden ajankohdat tiedotetaan Koha-repositorion Discussions-osiossa eli tiedotteissa.
 
+## Kuka saa osallistua
+
+Bugi-perjantaihin toivotaan osallistujia Koha-Suomen kimppojen pääkäyttäjistä ja tieteellisten Koha-kirjastojen pääkäyttäjistä.
+
 ## Osallistumiseen tarvitaan
 
 * käyttäjätunnus yhteisön [Bugzillaan](https://bugs.koha-community.org/bugzilla3/).
