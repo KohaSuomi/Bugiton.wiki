@@ -1,4 +1,4 @@
-## Mikä bugi-perjantai?
+## Mikä bugi-perjantai
 
 Bugi-perjantaisin on tarkoitus testata ja kommentoida yhteisön [Bugzillasta](https://bugs.koha-community.org/bugzilla3/) löytyviä, meille tärkeitä bögejä. Koha-Suomen henkilökunta etsii ennakkoon soveltuvia bögejä työn pohjaksi, mutta niitä voidaan etsiä myös bugi-perjantaisin.
 
