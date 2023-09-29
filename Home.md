@@ -1,0 +1,23 @@
+## Mikä bugi-perjantai?
+
+Bugi-perjantaisin on tarkoitus testata ja kommentoida yhteisön [Bugzillasta](https://bugs.koha-community.org/bugzilla3/) löytyviä, meille tärkeitä bögejä. Koha-Suomen henkilökunta etsii ennakkoon soveltuvia bögejä työn pohjaksi, mutta niitä voidaan etsiä myös bugi-perjantaisin.
+
+## Ajankohta
+
+Bugi-perjantai järjestetään noin kerran kuussa osoitteessa https://meet.jit.si/adminsuomikoha. Bugiperjantaiden ajankohdat tiedotetaan Koha-repositorion Discussions-osiossa eli tiedotteissa.
+
+## Osallistumiseen tarvitaan
+
+* käyttäjätunnus yhteisön [Bugzillaan](https://bugs.koha-community.org/bugzilla3/).
+* joissain tapauksissa [sandbox](https://wiki.koha-community.org/wiki/Sandboxes), osa voidaan testata meidän omilla testeillä.
+
+## Ohjeita Bugi-perjantaihin
+
+* Issues-välilehdelle kerätään käsiteltävät yhteisön bugit
+* Valitse itsellesi sopiva bög
+* Tutustu bögiin ja luo tarvittaessa sandbox, johon liität kyseisen bögin.
+* Testaa bögiä monipuolisesti
+* Jos korjaus/toiminnallisuus toimii, tee sign off sandboxin avulla ja käy sitten muokkaamassa bögin tilaksi signed off
+* Jos korjaus ei toimi, käy kommentoimassa bögiä ja kerro mahdollisimman tarkasti, miten se ei toimi ja missä tilanteessa. Myös esim. käytössä olleita aiheeseen liittyviä järjestelmäasetuksia voi mainita (esim. kun käytössä on xxx-järjestelmäasetus, tapahtuu näin). Muuta bögin tilaksi Failed QA.
+
+
