@@ -1,6 +1,6 @@
 # Yhteisöön raportoiminen
 
-Kannattaa aluksi tutustua yhteisön yhsityiskohtaisempiin [ohjeisiin](https://wiki.koha-community.org/wiki/Bug_Reporting_Guidelines) bugien raportoinnista. Lyhyesti:
+Kannattaa aluksi tutustua yhteisön yksityiskohtaisempiin [ohjeisiin](https://wiki.koha-community.org/wiki/Bug_Reporting_Guidelines) bugien raportoinnista. Lyhyesti:
 
 * Etusivulta New->Koha
 * Valitse mitä osaa Kohasta ja mitä versiota bugi koskee
