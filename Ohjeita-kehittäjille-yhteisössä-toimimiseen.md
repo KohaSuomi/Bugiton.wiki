@@ -37,13 +37,13 @@ Kannattaa harkita git bz työkalun käyttöönottoa (ohjeet asennukseen ja käyt
 Luo ensin patchi: 
 
 <pre>
-git format-patch <commitin hash>
+git format-patch [commitin hash]
 </pre>
 
 Jos olet sign-offaamassa patchia, käytä -s vipua:
 
 <pre>
-git format-patch -s <commitin hash>
+git format-patch -s [commitin hash]
 </pre>
 
 HUOM! Commitin hashin tulee olla viemääsi committia seuraavan commitin hash. Esimerkiksi, olet viemässä yhteisöön bugia 31326:
